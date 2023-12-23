@@ -2,3 +2,4 @@
 * [[Container Registry]]
 * [[References]]
 * [[Install az]]
+* [[docker run]]
