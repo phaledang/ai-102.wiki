@@ -14,6 +14,9 @@
 `Install-Module -Name Az -Repository PSGallery -Force -AllowClobber`
 <img width="662" alt="image" src="https://github.com/phaledang/ai-102/assets/22444241/773e62f1-6902-4a4b-a855-f82030077b2e">
 
+### Update install
+Update-Module -Name Az -Force
+
 ## References
 
 * https://learn.microsoft.com/en-us/powershell/azure/install-azps-windows?view=azps-11.1.0&tabs=powershell&pivots=windows-psgallery
