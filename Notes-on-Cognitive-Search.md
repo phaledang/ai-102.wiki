@@ -8,3 +8,14 @@ Solution: You migrate to a Cognitive Search service that uses a higher tier.
 
 https://docs.microsoft.com/en-us/azure/search/search-performance-analysis
 
+### 23. automated call handling system
+Text Analytics - detect langue.
+Translator - response in their own language.
+
+https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/how-tos/text-analytics-how-to-language-detection
+ 
+https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-overview
+
+### 24.
+https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0&pivots=programming-language-csharp
+https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/formrecognizer/Azure.AI.FormRecognizer/samples/README.md
