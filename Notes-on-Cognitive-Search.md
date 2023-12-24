@@ -16,6 +16,6 @@ https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/how-tos
  
 https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-overview
 
-### 24.
-https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0&pivots=programming-language-csharp
-https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/formrecognizer/Azure.AI.FormRecognizer/samples/README.md
+### 24.  Form Recognizer
+* https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0&pivots=programming-language-csharp
+* https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/formrecognizer/Azure.AI.FormRecognizer/samples/README.md
