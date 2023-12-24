@@ -4,3 +4,4 @@
 * [[Install az]]
 * [[docker run]]
 * [[Analyze performance]]
+* [[Notes on Cognitive Search]]
