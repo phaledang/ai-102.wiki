@@ -6,5 +6,5 @@ From the left-hand navigation menu, locate Monitoring and select Metrics.
 Use the available drop-downs to configure your query. For this example, let's set the time range to Last 30 days and the metric to Transaction.
 When the query is complete, you'll see a visualization of transaction over the last 30 days. To export this data, use the Export to Excel button located at the top of the page.
 
-# References
+# Sources
 https://learn.microsoft.com/en-us/azure/ai-services/diagnostic-logging
