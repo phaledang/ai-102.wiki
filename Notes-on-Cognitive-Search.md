@@ -16,7 +16,7 @@ https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/how-tos
  
 https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-overview
 
-### 24.  Form Recognizer
+### 24.  Form Recognizer: Azure Cognitive Services Form Recognizer is now Azure AI Document Intelligence.
 * https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0&pivots=programming-language-csharp
 * https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/formrecognizer/Azure.AI.FormRecognizer/samples/README.md
 * https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/sdk-overview-v3-1?view=doc-intel-3.1.0&tabs=csharp
