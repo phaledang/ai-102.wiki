@@ -23,3 +23,5 @@ https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-
 
 ### 25 optical character recognition (OCR) and text analytics
 https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/cognitive-search-with-skillsets
+![image](https://github.com/phaledang/ai-102/assets/22444241/0f46b733-f593-4cbc-b7e0-c321b485aeef)
+https://arch-center.azureedge.net/cognitive-search-with-skillsets.vsdx
