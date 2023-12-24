@@ -1,7 +1,7 @@
 # Direct Line Speech
-[Getting started with Direct Line Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#getting-started-with-direct-line-speech)
-[Sample code](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#sample-code)
-[Customization](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#customization)
-[Reference docs](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#reference-docs)
-[Next steps](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#next-steps)
+* [Getting started with Direct Line Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#getting-started-with-direct-line-speech)
+* [Sample code](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#sample-code)
+* [Customization](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#customization)
+* [Reference docs](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#reference-docs)
+* [Next steps](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#next-steps)
 Direct Line Speech is a robust, end-to-end solution for creating a flexible, extensible voice assistant. It is powered by the Bot Framework and its Direct Line Speech channel, that is optimized for voice-in, voice-out interaction with bots.
