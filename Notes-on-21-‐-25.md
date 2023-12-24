@@ -15,6 +15,8 @@ Translator - response in their own language.
 https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/how-tos/text-analytics-how-to-language-detection
  
 https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-overview
+### 25
+https://docs.microsoft.com/en-us/azure/architecture/solution-ideas/articles/cognitive-search-with-skillsets
 
 ### 24.  Form Recognizer: Azure Cognitive Services Form Recognizer is now Azure AI Document Intelligence.
 * https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0&pivots=programming-language-csharp
