@@ -17,8 +17,20 @@ adheres to the Microsoft responsible AI principle of inclusiveness. Inclusivenes
 
 # translator
 
-api/cognitive.microsofttranslator.com/text/analytics/v3.1/entities/recognition/general
+https://api.cognitive.microsofttranslator.com/translate?api-version=3.0
 
+curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&from=en&to=zh-Hans" -H "Ocp-Apim-Subscription-Key: <client-secret>" -H "Content-Type: application/json; charset=UTF-8" -d "[{'Text':'Hello, what is your name?'}]"
+
+### Translate a single input with language autodetection
+curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&to=zh-Hans" -H "Ocp-Apim-Subscription-Key: <client-secret>" -H "Content-Type: application/json; charset=UTF-8" -d "[{'Text':'Hello, what is your name?'}]"
+
+### Translate with transliteration
+Let's extend the previous example by adding transliteration. The following request asks for a Chinese translation written in Latin script.
+
+curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&to=zh-Hans&toScript=Latn" -H "Ocp-Apim-Subscription-Key: <client-secret>" -H "Content-Type: application/json; charset=UTF-8" -d "[{'Text':'Hello, what is your name?'}]"
+
+### Translate to multiple languages
+curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&from=en&to=zh-Hans&to=de" -H "Ocp-Apim-Subscription-Key: <client-secret>" -H "Content-Type: application/json; charset=UTF-8" -d "[{'Text':'Hello, what is your name?'}]"
 
 * https://docs.microsoft.com/en-us/azure/cognitive-services/translator/reference/v3-0-translate 
 * https://westcentralus.dev.cognitive.microsoft.com/docs/services/TextAnalytics-v3-1/operations/EntitiesRecognitionGeneral
