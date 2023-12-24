@@ -37,6 +37,21 @@ Start or update the indexer to trigger the skillset execution during the indexin
 
 By incorporating skillsets into your indexing process, you can enhance the capabilities of Azure Cognitive Search by leveraging AI to extract valuable information from your documents. This can improve search relevance and enable more advanced analysis of your indexed content.
 
+## Face API
+
+https://portal.vision.cognitive.azure.com/gallery/face
+
+https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-identity#face-detection-and-analysis
+
+https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/identity-client-library
+
+The Azure AI Face service provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software is important in many different scenarios, such as identification, touchless access control, and face blurring for privacy.
+
+You can use the Face service through a client library SDK or by calling the REST API directly. Follow the quickstart to get started.
+
+
+
+
 # References
 * https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-overview
 
