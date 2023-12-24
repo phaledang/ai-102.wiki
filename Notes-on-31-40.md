@@ -57,7 +57,7 @@ You can use the Face service through a client library SDK or by calling the REST
 * Facetable: Fields used in a faceted navigation structure.
 * Searchable: Fields used in full text search. Strings are searchable. Numeric fields and Boolean fields are often marked as not searchable.
 * https://learn.microsoft.com/en-us/azure/search/search-get-started-portal
-
+* https://learn.microsoft.com/en-us/azure/search/search-what-is-an-index
 # References
 * https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-overview
 
