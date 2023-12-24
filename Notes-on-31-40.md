@@ -9,6 +9,33 @@ Projections are defined in Azure AI Search skillsets, but the end results are th
 Solution: You add replicas
 
 https://docs.microsoft.com/en-us/azure/search/search-performance-analysis
+### Azure search skillset
+
+It seems there might be a slight confusion in your question, as skills-based indexing is not a widely recognized term in the context of Azure Cognitive Search or similar technologies. However, if you are referring to skills in the broader context of Azure Cognitive Search, I can provide information on skillsets.
+
+In Azure Cognitive Search, a skillset is a collection of cognitive skills that are applied to your data during indexing. Cognitive skills are AI components that process the content of your documents to extract information or enrich the content. They can include capabilities such as text extraction, language detection, sentiment analysis, entity recognition, and more.
+
+Here are the basic steps involved in setting up skills-based indexing in Azure Cognitive Search:
+
+Create a Skillset:
+Define a skillset that includes the cognitive skills you want to apply to your data. You can create a skillset through the Azure portal, Azure SDKs, or REST APIs.
+
+Define Cognitive Skills:
+Within the skillset, specify the cognitive skills you want to use. Cognitive skills are individual processing components that perform tasks like text extraction or image analysis. For example, you might include skills for extracting key phrases, language detection, or entity recognition.
+
+Configure Inputs and Outputs:
+For each cognitive skill, configure the input and output fields. Specify where the input data is coming from (e.g., a particular field in your document) and where the output should be stored.
+
+Configure Skillset Execution Order:
+If your skillset includes multiple cognitive skills, define the order in which they should be executed. The output of one skill can serve as the input for another.
+
+Attach the Skillset to an Indexer:
+When creating or updating an Azure Cognitive Search indexer, attach the skillset to it. This indicates that the defined cognitive skills should be applied during the indexing process.
+
+Run the Indexer:
+Start or update the indexer to trigger the skillset execution during the indexing process. The documents in your data source will be processed by the cognitive skills, and the extracted information will be stored in the search index.
+
+By incorporating skillsets into your indexing process, you can enhance the capabilities of Azure Cognitive Search by leveraging AI to extract valuable information from your documents. This can improve search relevance and enable more advanced analysis of your indexed content.
 
 # References
 * https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-overview
