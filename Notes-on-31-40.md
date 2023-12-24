@@ -49,8 +49,14 @@ The Azure AI Face service provides AI algorithms that detect, recognize, and ana
 
 You can use the Face service through a client library SDK or by calling the REST API directly. Follow the quickstart to get started.
 
-
-
+## Config Azure Cognitive search index
+![image](https://github.com/phaledang/ai-102/assets/22444241/afda0c96-94f3-4c5c-a9ec-a785f66fbbae)
+* Retrievable: Fields returned in a query response.
+* Filterable: Fields that accept a filter expression.
+* Sortable: Fields that accept an orderby expression.
+* Facetable: Fields used in a faceted navigation structure.
+* Searchable: Fields used in full text search. Strings are searchable. Numeric fields and Boolean fields are often marked as not searchable.
+* https://learn.microsoft.com/en-us/azure/search/search-get-started-portal
 
 # References
 * https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-overview
