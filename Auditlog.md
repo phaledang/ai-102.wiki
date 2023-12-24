@@ -1,3 +1,7 @@
+## Steps:
+### 1. First create a log analytics workspace.
+### 2. Go to Diagnostic settings -> add diagnostic setting -> click audit, alllogs, allmetrics and choose the workspace created in 1
+
 ## Enable diagnostic log collection
 Let's start by enabling diagnostic logging using the Azure portal.
 
