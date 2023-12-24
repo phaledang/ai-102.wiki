@@ -5,4 +5,4 @@ Azure Cognitive Services Form Recognizer is now Azure AI Document Intelligence.
 * [[Install az]]
 * [[docker run]]
 * [[Analyze performance]]
-* [[Notes on Cognitive Search]]
+* [[Notes on 21 ‐ 25]]
