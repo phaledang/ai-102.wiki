@@ -1,3 +1,4 @@
+Azure Cognitive Services Form Recognizer is now Azure AI Document Intelligence.
 * [[Install Nodejs on Windows]]
 * [[Container Registry]]
 * [[References]]
