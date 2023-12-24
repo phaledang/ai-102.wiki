@@ -58,6 +58,8 @@ You can use the Face service through a client library SDK or by calling the REST
 * Searchable: Fields used in full text search. Strings are searchable. Numeric fields and Boolean fields are often marked as not searchable.
 * https://learn.microsoft.com/en-us/azure/search/search-get-started-portal
 * https://learn.microsoft.com/en-us/azure/search/search-what-is-an-index
+
+## image-analysis
 * https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/image-analysis-client-library-40?tabs=visual-studio%2Clinux&pivots=programming-language-csharp
 * https://docs.microsoft.com/en-us/learn/modules/analyze-images-computer-vision/3-analyze-images 
 * https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/overview-image-analysis
