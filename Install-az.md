@@ -15,6 +15,8 @@
 <img width="662" alt="image" src="https://github.com/phaledang/ai-102/assets/22444241/773e62f1-6902-4a4b-a855-f82030077b2e">
 <img width="511" alt="image" src="https://github.com/phaledang/ai-102/assets/22444241/bd3710cd-7321-42ac-bdc9-d86719410a71">
 
+### Issue the term 'az' is not recognized
+Installing the AZ modules from here(https://aka.ms/installazurecliwindows), resolved the issue "the term 'az' is not recognized as the name of a cmdlet"
 ### Update install
 Update-Module -Name Az -Force
 
