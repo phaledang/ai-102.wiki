@@ -32,5 +32,11 @@ curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-versio
 ### Translate to multiple languages
 curl -X POST "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&from=en&to=zh-Hans&to=de" -H "Ocp-Apim-Subscription-Key: <client-secret>" -H "Content-Type: application/json; charset=UTF-8" -d "[{'Text':'Hello, what is your name?'}]"
 
+## Named Entity Recognition
+The API returns a list of general named entities in a given document. For the list of supported entity types, check [Supported Entity Types in Text Analytics API](https://aka.ms/taner). See the [Supported languages in Text Analytics API](https://aka.ms/talangs) for the list of enabled languages.
+
+### Request URL
+https://{endpoint}/text/analytics/v3.1/entities/recognition/general[?model-version][&showStats][&loggingOptOut][&stringIndexType]
+
 * https://docs.microsoft.com/en-us/azure/cognitive-services/translator/reference/v3-0-translate 
 * https://westcentralus.dev.cognitive.microsoft.com/docs/services/TextAnalytics-v3-1/operations/EntitiesRecognitionGeneral
