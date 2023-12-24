@@ -1,3 +1,7 @@
+# Search performance
+* https://docs.microsoft.com/en-us/azure/search/search-performance-analysis
+# Private endpoint
+* https://docs.microsoft.com/en-us/azure/private-link/private-endpoint-overview
 # Direct Line Speech
 * [Getting started with Direct Line Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#getting-started-with-direct-line-speech)
 * [Sample code](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/direct-line-speech#sample-code)
