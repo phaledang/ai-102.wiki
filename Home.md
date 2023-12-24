@@ -3,3 +3,4 @@
 * [[References]]
 * [[Install az]]
 * [[docker run]]
+* [[Analyze performance]]
