@@ -16,5 +16,9 @@ Direct Line Speech is a robust, end-to-end solution for creating a flexible, ext
 adheres to the Microsoft responsible AI principle of inclusiveness. Inclusiveness: AI systems should empower everyone and engage people.
 
 # translator
+
+api/cognitive.microsofttranslator.com/text/analytics/v3.1/entities/recognition/general
+
+
 * https://docs.microsoft.com/en-us/azure/cognitive-services/translator/reference/v3-0-translate 
 * https://westcentralus.dev.cognitive.microsoft.com/docs/services/TextAnalytics-v3-1/operations/EntitiesRecognitionGeneral
